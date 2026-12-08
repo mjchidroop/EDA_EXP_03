@@ -135,15 +135,20 @@ print("\nGini Coefficient:\n", gini)
 ```
 
 ## Output
+> Histogram
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/2516c482-b1a3-43bb-a519-ad9607e0f878" />
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/a1aa5d0a-6ccf-4756-9c7b-c152aed1232c" />
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/b73bc4a2-9cec-4b69-93ec-fc0fa05146fc" />
 
-Run the program and record:
-- Histograms for each pollutant
-- Numerical summary table
-- Spread measures table
-- Box plots and outlier summary
-- Min-Max scaled values
-- Z-score standardized values
-- Gini coefficients
+> Box-plots
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/9b3da706-56b3-4e15-9c8f-5457dbec5afa" />
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/084e25b5-f4ab-4b5c-95f8-358abf1da654" />
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/25e9df4d-b899-46bd-b2cb-5fe77ce55794" />
+<img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/a48abd43-1a00-43fe-a924-086fd2ab8ad9" />
+
+---
+<img width="341" height="390" alt="image" src="https://github.com/user-attachments/assets/b439c8bc-77cd-4a9c-8d68-1395943071c6" />
+
 
 ## Interpretation
 
